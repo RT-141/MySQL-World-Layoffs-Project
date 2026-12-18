@@ -1,10 +1,15 @@
-Key Findings: 
+**Key Findings:**
 
--- Layoffs peaked in 2023 having the highest recorded number of total layoffs
--- January 2021 had the highest recorded month-over-month percentage increase in layoffs of over 233%, August 2021 stood at 200%
+-- Layoffs peaked in 2023 having the highest recorded number of total layoffs at 430,000
+
+-- December 2020-January 2021 had the highest recorded month-over-month percentage increase in layoffs of over 233%, August 2021 stood at 200%
+
 -- 2022 witnessed four month-over-month percentage increases in layoffs of over 100% between different periods and seasons
--- 2021-2022 witnessed the highest recorded year-over-year percentage change increase in layoffs of over 2,500%
+
+-- 2021-2022 witnessed the highest recorded year-over-year percentage change increase in layoffs at 2,585%
+
 -- For the percentages of total layoffs by country, 72% of all layoffs were made by companies in the United States
+
 -- North America, Europe, and Southeast Asia are the most prone to layoffs and suffer from a greater degree of sector vulnerability 
    than most other regions with a few exceptions
 
@@ -36,13 +41,19 @@ Source(s): https://github.com/AlexTheAnalyst/MySQL-YouTube-Series/blob/main/layo
 Platform: MySQL
 
 
-Overall Insights for the Full Discussion:
+**Overall Insights for the Full Discussion:**
 
--- The Retail, Consumer, Other, Transportation, Hardware, Finance, Food, Healthcare, Infrastructure and Sales industries were the most affected 
+-- The Retail, Consumer, Other, Transportation, Hardware, Finance, Food, Healthcare, Infrastructure and Sales industries were the most affected by the layoffs
+
 -- The United States, India, Germany, UK, Sweden, Canada, Israel, Brazil, Australia, China, Singapore, and Indonesia had the greatest impact on layoffs
+
 -- The layoffs impact varied with the funds raised depending on the stage of the company, the amount of funds raised, and other contributing factors
+
 -- Higher-funded companies tend to lay off a larger share of their workforce because they raise large amounts of money to use it as a financial or resource buffer, a means for company size or growth, or due to overall conditions and company pressures
--- There seems to be a small correlation between funding and layoffs in terms of company stage and funds raised that may determine the size and the severity of company layoffs. 
+
+-- There seems to be a small correlation between funding and layoffs in terms of company stage and funds raised that may determine the size and the severity of company layoffs
+
 -- The correlation between funding and layoffs may be affected by a series of factors including company size, financial stability, external and internal pressures
--- Company stage does seem to matter when it comes to layoffs; smaller startup companies like Seed, Unknown, and Series A, B, C, and D companies may have a higher layoff percentage rate but lower total layoffs.
+
+-- Company stage does seem to matter when it comes to layoffs; smaller startup companies like Seed, Unknown, and Series A, B, C, and D companies may have a higher layoff percentage rate but lower total layoffs
 -- Series E, F, G, H, I, and J companies and Post-IPO companies tend to have higher total layoffs and lower layoff percentages due to company size, financial and economic pressures, external and internal pressures, operational viability, and maintaining profitability 
