@@ -14,6 +14,7 @@
    than most other regions with a few exceptions
 
 
+
 This is a two part project using MySQL that focuses on company layoffs around the world in the last few years. 
 
 Part 1 focuses on cleaning and preparing a real-world dataset of global layoffs using MySQL for a clear and reliable analysis.
@@ -21,6 +22,7 @@ Part 1 focuses on cleaning and preparing a real-world dataset of global layoffs 
 Part 2 focuses on conducting an exploratory data analysis on a cleaned dataset of world layoffs (Part 1) to uncover patterns in
 workforce reductions across companies, industries, countries, locations, and time, moving beyond a clean dataset to actual real-world
 insights
+
 
 
 Table of Contents:
@@ -33,12 +35,15 @@ Table of Contents:
 6. Estimated Workforce Size
 7. Layoffs by Company 
 8. Cumulative Totals & Additional Metrics
-9. Overall Insights 
+9. Overall Insights
+
+
 
 Source(s): https://github.com/AlexTheAnalyst/MySQL-YouTube-Series/blob/main/layoffs.csv
            https://www.youtube.com/watch?v=cnjhHZNJEDk&t=16149s
            
 Platform: MySQL
+
 
 
 **Overall Insights for the Full Discussion:**
